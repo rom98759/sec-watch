@@ -1,4 +1,4 @@
-FROM aquasec/trivy:0.76.2 AS trivy
+FROM aquasec/trivy:0.77.0 AS trivy
 
 FROM python:3.15-alpine3.23
 
